@@ -1,0 +1,17 @@
+# id	left	top	right	bottom	texture_id
+[SPRITES]
+#Khoi vang nguyen
+700001	300	135	315	150	20
+700002	318	135	333	150	20
+700003	336	135	351	150	20
+700004	354	135	369	150	20
+700005	372	135	387	150	20
+#Hat vang bi vo
+700006	494	120	501	127	20
+
+# ani_id	sprite1_id	time1	sprite2_id	time2	...
+[ANIMATIONS]
+#Animation khoi vang nguyen
+110000	700001	100	700002	100	700003	100	700004	100	700005	100
+#Animation cac hat vang roi
+110001	700006	1000

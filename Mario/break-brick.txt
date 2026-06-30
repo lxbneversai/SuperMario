@@ -1,0 +1,16 @@
+# id	left	top	right	bottom	texture_id
+[SPRITES]
+720001	48	0	63	15	80
+# Manh vo trai (bay len-trai roi roi xuong)
+720002	4	20	27	27	80
+# Manh vo phai (bay len-phai roi roi xuong)
+720003	4	20	27	27	80
+ 
+# ani_id	sprite1_id	time1	sprite2_id	time2	...
+[ANIMATIONS]
+# Khoi nguyen (idle)
+7200001	720001	1000
+# Manh vo trai
+7200002	720002	1000
+# Manh vo phai
+7200003	720003	1000

@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{e5716a08-6ba7-49cd-8e2d-aab5c9a4636a}</ProjectGuid>
+    <RootNamespace>Mario</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d10.lib;dxguid.lib;dinput8.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d10.lib;dxguid.lib;dinput8.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="Animation.h" />
+    <ClInclude Include="AnimationFrame.h" />
+    <ClInclude Include="Animations.h" />
+    <ClInclude Include="AssetIDs.h" />
+    <ClInclude Include="BackButton.h" />
+    <ClInclude Include="Background.h" />
+    <ClInclude Include="BlockBounce.h" />
+    <ClInclude Include="Boombarang.h" />
+    <ClInclude Include="Boss.h" />
+    <ClInclude Include="BossPhase2.h" />
+    <ClInclude Include="BossSpawner.h" />
+    <ClInclude Include="Break_Brick.h" />
+    <ClInclude Include="Brick.h" />
+    <ClInclude Include="CFireBounce.h" />
+    <ClInclude Include="CFireStraight.h" />
+    <ClInclude Include="Chest.h" />
+    <ClInclude Include="Climbing_Plant.h" />
+    <ClInclude Include="Cloud.h" />
+    <ClInclude Include="Cloud_Single.h" />
+    <ClInclude Include="Coin.h" />
+    <ClInclude Include="Collision.h" />
+    <ClInclude Include="CollisionEventManager.h" />
+    <ClInclude Include="CSlash.h" />
+    <ClInclude Include="CWeaponRock.h" />
+    <ClInclude Include="DeathCount.h" />
+    <ClInclude Include="debug.h" />
+    <ClInclude Include="Dust_Ground.h" />
+    <ClInclude Include="Enemy.h" />
+    <ClInclude Include="EnemyDropItem.h" />
+    <ClInclude Include="EnemyShootingObject.h" />
+    <ClInclude Include="FireBall.h" />
+    <ClInclude Include="FireBallSpawner.h" />
+    <ClInclude Include="Flower.h" />
+    <ClInclude Include="FlyTurtle.h" />
+    <ClInclude Include="FlyTurtle_Float.h" />
+    <ClInclude Include="Game.h" />
+    <ClInclude Include="GameObject.h" />
+    <ClInclude Include="GameOverTitle.h" />
+    <ClInclude Include="Goomba.h" />
+    <ClInclude Include="Fly_Wood.h" />
+    <ClInclude Include="Key.h" />
+    <ClInclude Include="UI_Panel_PlayScene.h" />
+    <ClInclude Include="IStompable.h" />
+    <ClInclude Include="Ice_Brick.h" />
+    <ClInclude Include="Item.h" />
+    <ClInclude Include="KeyEventHandler.h" />
+    <ClInclude Include="Mario.h" />
+    <ClInclude Include="MarioDie.h" />
+    <ClInclude Include="MarioFont.h" />
+    <ClInclude Include="Music_Brick.h" />
+    <ClInclude Include="Pipe.h" />
+    <ClInclude Include="Platform.h" />
+    <ClInclude Include="PlayButton.h" />
+    <ClInclude Include="PlayScene.h" />
+    <ClInclude Include="Portal.h" />
+    <ClInclude Include="Question_Block.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="SampleKeyEventHandler.h" />
+    <ClInclude Include="SaveGame.h" />
+    <ClInclude Include="Scene.h" />
+    <ClInclude Include="ShootingBoombarangTurtle.h" />
+    <ClInclude Include="Skull.h" />
+    <ClInclude Include="Spike.h" />
+    <ClInclude Include="Sprite.h" />
+    <ClInclude Include="Sprites.h" />
+    <ClInclude Include="StageButton.h" />
+    <ClInclude Include="StageIcon.h" />
+    <ClInclude Include="Texture.h" />
+    <ClInclude Include="Textures.h" />
+    <ClInclude Include="TitleStage.h" />
+    <ClInclude Include="Turtle.h" />
+    <ClInclude Include="TurtleShell.h" />
+    <ClInclude Include="UI_Element.h" />
+    <ClInclude Include="UI_Panel.h" />
+    <ClInclude Include="Utils.h" />
+    <ClInclude Include="Yellow_Brick.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Animation.cpp" />
+    <ClCompile Include="AnimationFrame.cpp" />
+    <ClCompile Include="Animations.cpp" />
+    <ClCompile Include="BackButton.cpp" />
+    <ClCompile Include="Background.cpp" />
+    <ClCompile Include="Boombarang.cpp" />
+    <ClCompile Include="Boss.cpp" />
+    <ClCompile Include="BossPhase2.cpp" />
+    <ClCompile Include="BossSpawner.cpp" />
+    <ClCompile Include="Break_Brick.cpp" />
+    <ClCompile Include="Brick.cpp" />
+    <ClCompile Include="CFireBounce.cpp" />
+    <ClCompile Include="CFireStraight.cpp" />
+    <ClCompile Include="Chest.cpp" />
+    <ClCompile Include="Climbing_Plant.cpp" />
+    <ClCompile Include="Cloud.cpp" />
+    <ClCompile Include="Cloud_Single.cpp" />
+    <ClCompile Include="Coin.cpp" />
+    <ClCompile Include="Collision.cpp" />
+    <ClCompile Include="CollisionEventManager.cpp" />
+    <ClCompile Include="CSlash.cpp" />
+    <ClCompile Include="CWeaponRock.cpp" />
+    <ClCompile Include="DeathCount.cpp" />
+    <ClCompile Include="debug.cpp" />
+    <ClCompile Include="Dust_Ground.cpp" />
+    <ClCompile Include="Enemy.cpp" />
+    <ClCompile Include="EnemyDropItem.cpp" />
+    <ClCompile Include="EnemyShootingObject.cpp" />
+    <ClCompile Include="FireBall.cpp" />
+    <ClCompile Include="FireBallSpawner.cpp" />
+    <ClCompile Include="Flower.cpp" />
+    <ClCompile Include="FlyTurtle.cpp" />
+    <ClCompile Include="FlyTurtle_Float.cpp" />
+    <ClCompile Include="Fly_Wood.cpp" />
+    <ClCompile Include="Game.cpp" />
+    <ClCompile Include="GameObject.cpp" />
+    <ClCompile Include="GameOverTitle.cpp" />
+    <ClCompile Include="Goomba.cpp" />
+    <ClCompile Include="Ice_Brick.cpp" />
+    <ClCompile Include="Item.cpp" />
+    <ClCompile Include="Key.cpp" />
+    <ClCompile Include="KeyEventHandler.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Mario.cpp" />
+    <ClCompile Include="MarioDie.cpp" />
+    <ClCompile Include="MarioFont.cpp" />
+    <ClCompile Include="Music_Brick.cpp" />
+    <ClCompile Include="Pipe.cpp" />
+    <ClCompile Include="Platform.cpp" />
+    <ClCompile Include="PlayButton.cpp" />
+    <ClCompile Include="PlayScene.cpp" />
+    <ClCompile Include="Portal.cpp" />
+    <ClCompile Include="Question_Block.cpp" />
+    <ClCompile Include="SampleKeyEventHandler.cpp" />
+    <ClCompile Include="SaveGame.cpp" />
+    <ClCompile Include="Scene.cpp" />
+    <ClCompile Include="ShootingBoombarangTurtle.cpp" />
+    <ClCompile Include="Skull.cpp" />
+    <ClCompile Include="UI_Panel_PlayScene.cpp" />
+    <ClCompile Include="Spike.cpp" />
+    <ClCompile Include="Sprite.cpp" />
+    <ClCompile Include="Sprites.cpp" />
+    <ClCompile Include="StageButton.cpp" />
+    <ClCompile Include="StageIcon.cpp" />
+    <ClCompile Include="Texture.cpp" />
+    <ClCompile Include="Textures.cpp" />
+    <ClCompile Include="TitleStage.cpp" />
+    <ClCompile Include="Turtle.cpp" />
+    <ClCompile Include="TurtleShell.cpp" />
+    <ClCompile Include="UI_Element.cpp" />
+    <ClCompile Include="UI_Panel.cpp" />
+    <ClCompile Include="Utils.cpp" />
+    <ClCompile Include="Yellow_Brick.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="break-brick.txt" />
+    <Text Include="brick.txt" />
+    <Text Include="chest.txt" />
+    <Text Include="climbing-plant.txt" />
+    <Text Include="cloud-single.txt" />
+    <Text Include="cloud.txt" />
+    <Text Include="coin.txt" />
+    <Text Include="dust-ground.txt" />
+    <Text Include="flower.txt" />
+    <Text Include="fly-wood.txt" />
+    <Text Include="gameover.txt" />
+    <Text Include="goomba.txt" />
+    <Text Include="ice-brick.txt" />
+    <Text Include="intro.txt" />
+    <Text Include="key.txt" />
+    <Text Include="mario-sample.txt" />
+    <Text Include="mario.txt" />
+    <Text Include="music-brick.txt" />
+    <Text Include="number.txt" />
+    <Text Include="pipe.txt" />
+    <Text Include="save.txt" />
+    <Text Include="scene0005.txt" />
+    <Text Include="scene01.txt" />
+    <Text Include="scene02.txt" />
+    <Text Include="question_block.txt" />
+    <Text Include="fly-turtle.txt" />
+    <Text Include="scene03.txt" />
+    <Text Include="scene04.txt" />
+    <Text Include="scene05.txt" />
+    <Text Include="scene06.txt" />
+    <Text Include="ShootingBoombarangTurtle.txt" />
+    <Text Include="spike.txt" />
+    <Text Include="stage.txt" />
+    <Text Include="Boss.txt" />
+    <Text Include="UI_text_sprites.txt" />
+    <Text Include="stage_clear.txt" />
+    <Text Include="turtle.txt" />
+    <Text Include="item.txt" />
+    <Text Include="yellow-brick.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="C:\Users\newul\Downloads\lucky_block_rainbow.png" />
+    <Image Include="textures\bbox.png" />
+    <Image Include="textures\Black.png" />
+    <Image Include="textures\Castle.png" />
+    <Image Include="textures\enemies.png" />
+    <Image Include="textures\intro-mario.jpg" />
+    <Image Include="textures\mario.png" />
+    <Image Include="textures\Mario_UI_font.png" />
+    <Image Include="textures\misc.png" />
+    <Image Include="textures\misc2.png" />
+    <Image Include="textures\OverWorld.png" />
+    <Image Include="textures\player_slash.png" />
+    <Image Include="textures\pngegg.png" />
+    <Image Include="textures\rubble.png" />
+    <Image Include="textures\sword_in_rock.png" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+    <Import Project="..\packages\Microsoft.DXSDK.D3DX.9.29.952.8\build\native\Microsoft.DXSDK.D3DX.targets" Condition="Exists('..\packages\Microsoft.DXSDK.D3DX.9.29.952.8\build\native\Microsoft.DXSDK.D3DX.targets')" />
+  </ImportGroup>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.DXSDK.D3DX.9.29.952.8\build\native\Microsoft.DXSDK.D3DX.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.DXSDK.D3DX.9.29.952.8\build\native\Microsoft.DXSDK.D3DX.targets'))" />
+  </Target>
+</Project>

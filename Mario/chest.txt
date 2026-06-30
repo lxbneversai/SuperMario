@@ -1,0 +1,9 @@
+# id	left	top	right	bottom	texture_id
+[SPRITES]
+670001	372	207	387	222	20
+670002	390	207	405	222	20
+
+# ani_id	sprite1_id	time1	sprite2_id	time2	...
+[ANIMATIONS]
+6700001	670001	1000
+6700002	670002	1000

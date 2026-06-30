@@ -1,0 +1,262 @@
+# list of object assets to load in this scene
+[ASSETS]
+mario.txt
+brick.txt
+dust-ground.txt
+fly-wood.txt
+music-brick.txt
+cloud-single.txt
+coin.txt
+question_block.txt
+yellow-brick.txt
+break-brick.txt
+spike.txt
+pipe.txt
+goomba.txt
+turtle.txt
+fly-turtle.txt
+chest.txt
+key.txt
+UI_text_sprites.txt
+#
+[CAMERA]
+1440
+[OBJECTS]
+# type	x	y	extra_settings per object type
+# 0=Mario  1=Brick  2=Goomba  4=Coin  5=Platform  6=QuestionBlock
+# 7=Turtle  9=FlyTurtle  50=Portal  71=YellowBrick  72=Chest
+# 74=Pipe  78=BreakBrick  79=FlyWood  80=DustGround  81=CloudSingle  82=MusicBrick  90=Spike
+
+# MARIO
+0	40	152
+
+# Dust Ground 1
+80	8	200	20	3
+
+# Music Brick
+82	264	200
+
+# FlyWood (mat dat)
+79	328	200	3
+79	424	200	6
+79	552	200	4
+79	648	200	3
+
+# Dust Ground 2
+80	728	200	20	3
+
+# Dust Ground 3
+80	1096	200	20	3
+
+# CloudSingle hang 1
+81	264	56
+81	280	56
+81	296	56
+81	312	56
+81	328	56
+81	344	56
+81	360	56
+81	376	56
+
+# Coin hinh kim cuong tren CloudSingle hang 1
+4	280	40
+4	296	24
+4	296	40
+4	312	24
+4	312	40
+4	328	24
+4	328	40
+4	344	24
+4	344	40
+4	360	24
+4	360	40
+4	376	24
+4	376	40
+
+# CloudSingle hang 2 voi Question block
+81	424	56
+81	440	56
+81	456	56
+81	472	56
+81	488	56
+81	504	56
+
+# Question block tren hang 2
+6	456	8	4	4
+6	472	8	4	4
+
+# Yellow brick hai ben Question block
+71	440	8
+71	488	8
+
+# Brick cuoi hang
+1	504	8
+
+# Coin duoi CloudSingle hang 1
+4	344	184
+4	360	184
+
+# Coin duoi CloudSingle hang 2
+4	440	184
+4	456	184
+4	472	184
+4	488	184
+
+# CloudSingle hang 3
+81	520	56
+81	584	56
+81	600	56
+81	616	56
+81	632	56
+81	648	56
+
+# Coin zigzag tren hang 3
+4	584	8
+4	600	-8
+4	600	24
+4	616	8
+4	616	40
+4	632	-8
+4	632	24
+4	648	8
+
+# Yellow brick tren hang 3
+71	616	-8
+
+# Coin duoi hang 3
+4	568	184
+4	584	168
+4	584	184
+
+# FlyTurtle bay tren may
+9	360	-40	1
+9	504	-40	1
+9	648	-40	1
+
+# CloudSingle hang 4
+81	664	56
+81	728	56
+81	744	56
+81	760	56
+
+# Coin gan Mario (dau map)
+4	88	152
+4	88	168
+4	88	184
+4	104	152
+4	104	184
+4	120	152
+4	120	168
+4	120	184
+
+# Coin cot gan Music Brick
+4	264	104
+4	264	120
+4	264	136
+
+# Chest dau map
+72	296	184	1 
+
+# Goomba dau map (co key)
+2	216	184	1 1
+
+# Coin khu vuc FlyWood
+4	648	168
+4	664	168
+4	664	184
+4	680	168
+
+# Pipe 1
+74	808	168	2
+
+# Turtle
+7	840	184	1
+
+# Coin truoc Pipe 2
+4	776	184
+4	792	184
+4	824	152
+4	856	184
+
+# Pipe 2
+74	872	136	4
+
+# Break brick
+78	904	184
+
+# Coin truoc Pipe 3
+4	888	120
+4	920	184
+4	936	184
+
+# Pipe 3
+74	968	136	4
+
+# Chest sau Pipe
+72	1000	184	1
+
+# Coin tai Pipe 3
+4	984	120
+
+# Spike
+90	1048	232
+90	1064	232
+90	1080	232
+
+# Question block hang cuoi
+6	1144	136	4	4
+6	1160	136	4	4
+6	1176	136	4	4
+6	1288	136	4	4
+6	1304	136	4	4
+6	1320	136	4	4
+
+# Yellow brick duoi Question block
+71	1160	72
+71	1304	72
+
+# FlyWood gan Question block
+79	1192	136	3
+
+# Goomba duoi Question block
+2	1224	184	1
+2	1304	184	1
+
+# Coin duoi Question block
+4	1160	184
+4	1176	184
+4	1192	184
+4	1208	184
+4	1240	184
+4	1256	184
+4	1272	184
+4	1288	184
+4	1320	184
+4	1336	184
+4	1352	184
+
+# Chest cuoi hang Question block
+72	760	40	1
+
+# Goomba cuoi map
+2	952	184	1
+
+# Tuong Brick cuoi map
+1	1384	184
+1	1400	168
+1	1400	184
+1	1416	152
+1	1416	168
+1	1416	184
+1	1416	200
+1	1416	216
+1	1416	232
+1	1432	152
+1	1432	168
+1	1432	184
+1	1432	200
+1	1432	216
+1	1432	232
+
+# Portal to stage 4
+50    1420    116    1460    176    4

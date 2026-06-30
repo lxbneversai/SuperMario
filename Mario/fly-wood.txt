@@ -1,0 +1,8 @@
+# id    left  top   right  bottom  texture_id
+[SPRITES]
+#WALK
+730001   354     171   369     186     20
+730002   372     171   387     186     20
+730003   390     171   405     186     20
+
+[ANIMATIONS]

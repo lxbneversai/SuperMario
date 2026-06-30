@@ -1,0 +1,11 @@
+# id    left  top   right  bottom  texture_id
+[SPRITES]
+#Than day leo
+770001   336     261   350     276     20
+
+#Ngon day leo
+770002   356     261   368     276     20
+
+[ANIMATIONS]
+7700001	770001 1000
+7700002	770002 1000

@@ -1,0 +1,781 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Source Files\Animation">
+      <UniqueIdentifier>{901b57fc-c570-4626-a012-16cada67b1e8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameEngine">
+      <UniqueIdentifier>{c6fc78ef-63b5-465a-866f-2bef10c58dd1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameObject">
+      <UniqueIdentifier>{0c8a6452-dc3f-468e-a18a-da7c4abc1c2c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Scene">
+      <UniqueIdentifier>{57d97ea0-50e9-4d09-a9ad-4ee623debe2a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Animation">
+      <UniqueIdentifier>{92f4036b-ff03-4b72-b39e-9d2b4b55ed8b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Textures">
+      <UniqueIdentifier>{8580569f-d546-4c47-9467-db43358b7d82}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Data">
+      <UniqueIdentifier>{674b66d4-a1de-48b4-bb36-46ba7e5dde3f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\GameObject">
+      <UniqueIdentifier>{0d1dca9a-0e91-43e6-8d44-9288e9cddce7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\GameEngine">
+      <UniqueIdentifier>{b43f376a-b838-496a-831a-e261155ecdd2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\KeyHandler">
+      <UniqueIdentifier>{a7ca7b4c-e577-4050-9ba1-f2c74b0f64b9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Scene">
+      <UniqueIdentifier>{42bfb24f-d799-43e4-b0de-34135b08613b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Misc">
+      <UniqueIdentifier>{64f0f727-8f0a-4a5f-bc09-ec984c9923b6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Scene">
+      <UniqueIdentifier>{a9ab73c0-6069-4430-8069-b03b291e80b4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameObject\Frame">
+      <UniqueIdentifier>{24b64823-b24e-482b-b76c-b799a4ce8b9d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\GameObject\Frame">
+      <UniqueIdentifier>{5c92e055-5066-4fe9-83bb-6eed4a74ba4d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Textures\Item">
+      <UniqueIdentifier>{b2539a80-a2fa-4d1e-b80d-054095261244}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Textures\Mario Default">
+      <UniqueIdentifier>{178ea204-a25f-4238-8f2a-a637932296b4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameObject\KeyHandler">
+      <UniqueIdentifier>{257507c9-7daa-4b91-bc50-dec3debc7b73}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\GameObject\Interactables">
+      <UniqueIdentifier>{ec378189-2d7e-4d4a-9a14-6a7b243d8801}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\GameObject\Blocks">
+      <UniqueIdentifier>{f5aa86d7-a48d-4b11-9a30-6253ac16a0b0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\GameObject\Enemies">
+      <UniqueIdentifier>{ba99ce14-a40c-4531-85cd-7d4ade5f97fe}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\GameObject\UI">
+      <UniqueIdentifier>{02509536-3986-43dc-9bc1-b58901e6db3b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\GameObject\Decorations">
+      <UniqueIdentifier>{39a40dba-3174-46b7-8099-dcca51645c80}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\KeyHandler">
+      <UniqueIdentifier>{257507c9-7daa-4b91-bc50-dec3debc7b73}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameObject\UI">
+      <UniqueIdentifier>{493eee3f-7221-4451-a8ef-61566debee06}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameObject\Interactables">
+      <UniqueIdentifier>{f90835df-f239-478f-a1f6-b8220120e8e1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameObject\Blocks">
+      <UniqueIdentifier>{839ef454-c52f-43c2-b079-9c96c0f99bbf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameObject\Enemies">
+      <UniqueIdentifier>{e7d3fb52-58a0-4a26-a1e5-ed0ebb1a7880}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameObject\Decorations">
+      <UniqueIdentifier>{a85a6e1d-43a6-4eb1-b966-e9b84e321d34}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\GameObject\Item">
+      <UniqueIdentifier>{07e710cf-9833-47c2-9877-bcd0a2b8ef9a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameObject\Item">
+      <UniqueIdentifier>{c76259f6-d4ea-44d5-9cb9-2be59396469b}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation.cpp">
+      <Filter>Source Files\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="AnimationFrame.cpp">
+      <Filter>Source Files\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="Animations.cpp">
+      <Filter>Source Files\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="Texture.cpp">
+      <Filter>Source Files\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="Textures.cpp">
+      <Filter>Source Files\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="Sprite.cpp">
+      <Filter>Source Files\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="Sprites.cpp">
+      <Filter>Source Files\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="debug.cpp">
+      <Filter>Source Files\GameEngine</Filter>
+    </ClCompile>
+    <ClCompile Include="Game.cpp">
+      <Filter>Source Files\GameEngine</Filter>
+    </ClCompile>
+    <ClCompile Include="KeyEventHandler.cpp">
+      <Filter>Source Files\KeyHandler</Filter>
+    </ClCompile>
+    <ClCompile Include="SampleKeyEventHandler.cpp">
+      <Filter>Source Files\KeyHandler</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObject.cpp">
+      <Filter>Source Files\GameObject</Filter>
+    </ClCompile>
+    <ClCompile Include="Mario.cpp">
+      <Filter>Source Files\GameObject</Filter>
+    </ClCompile>
+    <ClCompile Include="Collision.cpp">
+      <Filter>Source Files\GameEngine</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PlayScene.cpp">
+      <Filter>Source Files\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene.cpp">
+      <Filter>Source Files\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="CSlash.cpp">
+      <Filter>Source Files\GameObject\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="Fly_Wood.cpp">
+      <Filter>Source Files\GameObject</Filter>
+    </ClCompile>
+    <ClCompile Include="CollisionEventManager.cpp">
+      <Filter>Source Files\GameEngine</Filter>
+    </ClCompile>
+    <ClCompile Include="BackButton.cpp">
+      <Filter>Source Files\GameObject\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Break_Brick.cpp">
+      <Filter>Source Files\GameObject\Blocks</Filter>
+    </ClCompile>
+    <ClCompile Include="Brick.cpp">
+      <Filter>Source Files\GameObject\Blocks</Filter>
+    </ClCompile>
+    <ClCompile Include="Chest.cpp">
+      <Filter>Source Files\GameObject\Interactables</Filter>
+    </ClCompile>
+    <ClCompile Include="Climbing_Plant.cpp">
+      <Filter>Source Files\GameObject\Interactables</Filter>
+    </ClCompile>
+    <ClCompile Include="Coin.cpp">
+      <Filter>Source Files\GameObject\Interactables</Filter>
+    </ClCompile>
+    <ClCompile Include="CWeaponRock.cpp">
+      <Filter>Source Files\GameObject\Interactables</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy.cpp">
+      <Filter>Source Files\GameObject\Enemies</Filter>
+    </ClCompile>
+    <ClCompile Include="FlyTurtle.cpp">
+      <Filter>Source Files\GameObject\Enemies</Filter>
+    </ClCompile>
+    <ClCompile Include="Goomba.cpp">
+      <Filter>Source Files\GameObject\Enemies</Filter>
+    </ClCompile>
+    <ClCompile Include="Ice_Brick.cpp">
+      <Filter>Source Files\GameObject\Blocks</Filter>
+    </ClCompile>
+    <ClCompile Include="Pipe.cpp">
+      <Filter>Source Files\GameObject\Interactables</Filter>
+    </ClCompile>
+    <ClCompile Include="Platform.cpp">
+      <Filter>Source Files\GameObject\Blocks</Filter>
+    </ClCompile>
+    <ClCompile Include="Portal.cpp">
+      <Filter>Source Files\GameObject\Interactables</Filter>
+    </ClCompile>
+    <ClCompile Include="Question_Block.cpp">
+      <Filter>Source Files\GameObject\Blocks</Filter>
+    </ClCompile>
+    <ClCompile Include="Spike.cpp">
+      <Filter>Source Files\GameObject\Blocks</Filter>
+    </ClCompile>
+    <ClCompile Include="Music_Brick.cpp">
+      <Filter>Source Files\GameObject\Blocks</Filter>
+    </ClCompile>
+    <ClCompile Include="PlayButton.cpp">
+      <Filter>Source Files\GameObject\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="StageButton.cpp">
+      <Filter>Source Files\GameObject\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="TitleStage.cpp">
+      <Filter>Source Files\GameObject\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Yellow_Brick.cpp">
+      <Filter>Source Files\GameObject\Blocks</Filter>
+    </ClCompile>
+    <ClCompile Include="Turtle.cpp">
+      <Filter>Source Files\GameObject\Enemies</Filter>
+    </ClCompile>
+    <ClCompile Include="ShootingBoombarangTurtle.cpp">
+      <Filter>Source Files\GameObject\Enemies</Filter>
+    </ClCompile>
+    <ClCompile Include="EnemyDropItem.cpp">
+      <Filter>Source Files\GameObject\Enemies</Filter>
+    </ClCompile>
+    <ClCompile Include="TurtleShell.cpp">
+      <Filter>Source Files\GameObject\Enemies</Filter>
+    </ClCompile>
+    <ClCompile Include="EnemyDropItem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TurtleShell.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Flower.cpp">
+      <Filter>Source Files\GameObject\Decorations</Filter>
+    </ClCompile>
+    <ClCompile Include="Item.cpp">
+      <Filter>Source Files\GameObject\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="CFireStraight.cpp">
+      <Filter>Source Files\GameObject\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="CFireBounce.cpp">
+      <Filter>Source Files\GameObject\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="EnemyShootingObject.cpp">
+      <Filter>Source Files\GameObject\Enemies</Filter>
+    </ClCompile>
+    <ClCompile Include="Boombarang.cpp">
+      <Filter>Source Files\GameObject\Enemies</Filter>
+    </ClCompile>
+    <ClCompile Include="StageIcon.cpp">
+      <Filter>Source Files\GameObject\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="DeathCount.cpp">
+      <Filter>Source Files\GameObject\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Skull.cpp">
+      <Filter>Source Files\GameObject\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Background.cpp">
+      <Filter>Source Files\GameObject\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="MarioFont.cpp">
+      <Filter>Source Files\GameObject\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="SaveGame.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FlyTurtle_Float.cpp">
+      <Filter>Source Files\GameObject\Enemies</Filter>
+    </ClCompile>
+    <ClCompile Include="Boss.cpp">
+      <Filter>Source Files\GameObject\Enemies</Filter>
+    </ClCompile>
+    <ClCompile Include="BossPhase2.cpp">
+      <Filter>Source Files\GameObject\Enemies</Filter>
+    </ClCompile>
+    <ClCompile Include="BossSpawner.cpp">
+      <Filter>Source Files\GameObject\Enemies</Filter>
+    </ClCompile>
+    <ClCompile Include="FireBall.cpp">
+      <Filter>Source Files\GameObject\Enemies</Filter>
+    </ClCompile>
+    <ClCompile Include="FireBallSpawner.cpp">
+      <Filter>Source Files\GameObject\Enemies</Filter>
+    </ClCompile>
+    <ClCompile Include="GameOverTitle.cpp">
+      <Filter>Source Files\GameObject\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="MarioDie.cpp">
+      <Filter>Source Files\GameObject</Filter>
+    </ClCompile>
+    <ClCompile Include="Cloud.cpp">
+      <Filter>Source Files\GameObject\Blocks</Filter>
+    </ClCompile>
+    <ClCompile Include="Cloud_Single.cpp">
+      <Filter>Source Files\GameObject\Blocks</Filter>
+    </ClCompile>
+    <ClCompile Include="Dust_Ground.cpp">
+      <Filter>Source Files\GameObject\Blocks</Filter>
+    </ClCompile>
+    <ClCompile Include="UI_Panel_PlayScene.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="UI_Element.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="UI_Panel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Key.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Animation.h">
+      <Filter>Header Files\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="AnimationFrame.h">
+      <Filter>Header Files\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="Animations.h">
+      <Filter>Header Files\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="Sprite.h">
+      <Filter>Header Files\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="Sprites.h">
+      <Filter>Header Files\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="Collision.h">
+      <Filter>Header Files\GameEngine</Filter>
+    </ClInclude>
+    <ClInclude Include="Game.h">
+      <Filter>Header Files\GameEngine</Filter>
+    </ClInclude>
+    <ClInclude Include="debug.h">
+      <Filter>Header Files\GameEngine</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObject.h">
+      <Filter>Header Files\GameObject</Filter>
+    </ClInclude>
+    <ClInclude Include="Mario.h">
+      <Filter>Header Files\GameObject</Filter>
+    </ClInclude>
+    <ClInclude Include="KeyEventHandler.h">
+      <Filter>Header Files\KeyHandler</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene.h">
+      <Filter>Header Files\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="Textures.h">
+      <Filter>Header Files\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="Texture.h">
+      <Filter>Header Files\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="PlayScene.h">
+      <Filter>Header Files\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="SampleKeyEventHandler.h">
+      <Filter>Header Files\KeyHandler</Filter>
+    </ClInclude>
+    <ClInclude Include="AssetIDs.h">
+      <Filter>Header Files\Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Header Files\Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils.h">
+      <Filter>Header Files\Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="CSlash.h">
+      <Filter>Header Files\GameObject\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="Fly_Wood.h">
+      <Filter>Header Files\GameObject</Filter>
+    </ClInclude>
+    <ClInclude Include="CollisionEventManager.h">
+      <Filter>Header Files\GameEngine</Filter>
+    </ClInclude>
+    <ClInclude Include="BackButton.h">
+      <Filter>Header Files\GameObject\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Break_Brick.h">
+      <Filter>Header Files\GameObject\Blocks</Filter>
+    </ClInclude>
+    <ClInclude Include="Brick.h">
+      <Filter>Header Files\GameObject\Blocks</Filter>
+    </ClInclude>
+    <ClInclude Include="Chest.h">
+      <Filter>Header Files\GameObject\Interactables</Filter>
+    </ClInclude>
+    <ClInclude Include="Climbing_Plant.h">
+      <Filter>Header Files\GameObject\Interactables</Filter>
+    </ClInclude>
+    <ClInclude Include="Cloud.h">
+      <Filter>Header Files\GameObject\Decorations</Filter>
+    </ClInclude>
+    <ClInclude Include="Cloud_Single.h">
+      <Filter>Header Files\GameObject\Decorations</Filter>
+    </ClInclude>
+    <ClInclude Include="Coin.h">
+      <Filter>Header Files\GameObject\Interactables</Filter>
+    </ClInclude>
+    <ClInclude Include="CWeaponRock.h">
+      <Filter>Header Files\GameObject\Interactables</Filter>
+    </ClInclude>
+    <ClInclude Include="Dust_Ground.h">
+      <Filter>Header Files\GameObject\Decorations</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy.h">
+      <Filter>Header Files\GameObject\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="Flower.h">
+      <Filter>Header Files\GameObject\Decorations</Filter>
+    </ClInclude>
+    <ClInclude Include="Ice_Brick.h">
+      <Filter>Header Files\GameObject\Blocks</Filter>
+    </ClInclude>
+    <ClInclude Include="MarioFont.h">
+      <Filter>Header Files\GameObject\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Music_Brick.h">
+      <Filter>Header Files\GameObject\Blocks</Filter>
+    </ClInclude>
+    <ClInclude Include="Pipe.h">
+      <Filter>Header Files\GameObject\Interactables</Filter>
+    </ClInclude>
+    <ClInclude Include="Question_Block.h">
+      <Filter>Header Files\GameObject\Blocks</Filter>
+    </ClInclude>
+    <ClInclude Include="Spike.h">
+      <Filter>Header Files\GameObject\Blocks</Filter>
+    </ClInclude>
+    <ClInclude Include="Platform.h">
+      <Filter>Header Files\GameObject\Blocks</Filter>
+    </ClInclude>
+    <ClInclude Include="PlayButton.h">
+      <Filter>Header Files\GameObject\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="TitleStage.h">
+      <Filter>Header Files\GameObject\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="StageButton.h">
+      <Filter>Header Files\GameObject\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Portal.h">
+      <Filter>Header Files\GameObject\Interactables</Filter>
+    </ClInclude>
+    <ClInclude Include="Yellow_Brick.h">
+      <Filter>Header Files\GameObject\Blocks</Filter>
+    </ClInclude>
+    <ClInclude Include="Turtle.h">
+      <Filter>Header Files\GameObject\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy.h">
+      <Filter>Header Files\GameObject\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="Turtle.h">
+      <Filter>Header Files\GameObject\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="BackButton.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CollisionEventManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Pipe.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Question_Block.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy.h">
+      <Filter>Header Files\GameObject\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="TurtleShell.h">
+      <Filter>Header Files\GameObject\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="EnemyDropItem.h">
+      <Filter>Header Files\GameObject\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="IStompable.h">
+      <Filter>Header Files\GameObject\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="Turtle.h">
+      <Filter>Header Files\GameObject\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="IStompable.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ShootingBoombarangTurtle.h">
+      <Filter>Header Files\GameObject\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="EnemyDropItem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TurtleShell.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Item.h">
+      <Filter>Header Files\GameObject\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="IStompable.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Item.h">
+      <Filter>Header Files\GameObject\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="CFireStraight.h">
+      <Filter>Header Files\GameObject\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="CFireBounce.h">
+      <Filter>Header Files\GameObject\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="Item.h">
+      <Filter>Header Files\GameObject\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="EnemyShootingObject.h">
+      <Filter>Header Files\GameObject\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="Boombarang.h">
+      <Filter>Header Files\GameObject\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="StageIcon.h">
+      <Filter>Header Files\GameObject\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="DeathCount.h">
+      <Filter>Header Files\GameObject\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Skull.h">
+      <Filter>Header Files\GameObject\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Background.h">
+      <Filter>Header Files\GameObject\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="SaveGame.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FlyTurtle.h">
+      <Filter>Header Files\GameObject\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="Goomba.h">
+      <Filter>Header Files\GameObject\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="FlyTurtle.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Goomba.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Boss.h">
+      <Filter>Header Files\GameObject\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="BossPhase2.h">
+      <Filter>Header Files\GameObject\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="BlockBounce.h">
+      <Filter>Header Files\GameObject\Blocks</Filter>
+    </ClInclude>
+    <ClInclude Include="MarioDie.h">
+      <Filter>Header Files\GameObject</Filter>
+    </ClInclude>
+    <ClInclude Include="GameOverTitle.h">
+      <Filter>Header Files\GameObject\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="FlyTurtle_Float.h">
+      <Filter>Header Files\GameObject\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="BossSpawner.h">
+      <Filter>Header Files\GameObject\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="FireBall.h">
+      <Filter>Header Files\GameObject\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="FireBallSpawner.h">
+      <Filter>Header Files\GameObject\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="UI_Panel_PlayScene.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="UI_Element.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="UI_Panel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Key.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="scene01.txt">
+      <Filter>Resource Files\Scene</Filter>
+    </Text>
+    <Text Include="scene02.txt">
+      <Filter>Resource Files\Scene</Filter>
+    </Text>
+    <Text Include="scene0005.txt">
+      <Filter>Resource Files\Scene</Filter>
+    </Text>
+    <Text Include="brick.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="cloud.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="coin.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="goomba.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="mario.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="mario-sample.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="question_block.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="item.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="turtle.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="break-brick.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="chest.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="flower.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="ice-brick.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="pipe.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="yellow-brick.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="intro.txt">
+      <Filter>Resource Files\Scene</Filter>
+    </Text>
+    <Text Include="fly-turtle.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="fly-wood.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="dust-ground.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="cloud-single.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="stage.txt">
+      <Filter>Resource Files\Scene</Filter>
+    </Text>
+    <Text Include="music-brick.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="spike.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="climbing-plant.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="scene03.txt">
+      <Filter>Resource Files\Scene</Filter>
+    </Text>
+    <Text Include="scene04.txt">
+      <Filter>Resource Files\Scene</Filter>
+    </Text>
+    <Text Include="scene05.txt">
+      <Filter>Resource Files\Scene</Filter>
+    </Text>
+    <Text Include="gameover.txt">
+      <Filter>Resource Files\Scene</Filter>
+    </Text>
+    <Text Include="ShootingBoombarangTurtle.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="scene06.txt">
+      <Filter>Resource Files\Scene</Filter>
+    </Text>
+    <Text Include="number.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="save.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="Boss.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="UI_text_sprites.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+    <Text Include="stage_clear.txt">
+      <Filter>Resource Files\Scene</Filter>
+    </Text>
+    <Text Include="key.txt">
+      <Filter>Resource Files\Data</Filter>
+    </Text>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="textures\player_slash.png">
+      <Filter>Resource Files\Textures\Item</Filter>
+    </Image>
+    <Image Include="textures\sword_in_rock.png">
+      <Filter>Resource Files\Textures\Item</Filter>
+    </Image>
+    <Image Include="textures\bbox.png">
+      <Filter>Resource Files\Textures\Mario Default</Filter>
+    </Image>
+    <Image Include="textures\enemies.png">
+      <Filter>Resource Files\Textures\Mario Default</Filter>
+    </Image>
+    <Image Include="textures\mario.png">
+      <Filter>Resource Files\Textures\Mario Default</Filter>
+    </Image>
+    <Image Include="C:\Users\newul\Downloads\lucky_block_rainbow.png">
+      <Filter>Resource Files\Textures\Mario Default</Filter>
+    </Image>
+    <Image Include="textures\misc.png">
+      <Filter>Resource Files\Textures\Mario Default</Filter>
+    </Image>
+    <Image Include="textures\rubble.png">
+      <Filter>Resource Files\Textures\Item</Filter>
+    </Image>
+    <Image Include="textures\Black.png">
+      <Filter>Resource Files\Textures\Mario Default</Filter>
+    </Image>
+    <Image Include="textures\Castle.png">
+      <Filter>Resource Files\Textures\Mario Default</Filter>
+    </Image>
+    <Image Include="textures\intro-mario.jpg">
+      <Filter>Resource Files\Textures\Mario Default</Filter>
+    </Image>
+    <Image Include="textures\misc2.png">
+      <Filter>Resource Files\Textures\Mario Default</Filter>
+    </Image>
+    <Image Include="textures\OverWorld.png">
+      <Filter>Resource Files\Textures\Mario Default</Filter>
+    </Image>
+    <Image Include="textures\pngegg.png">
+      <Filter>Resource Files\Textures\Mario Default</Filter>
+    </Image>
+    <Image Include="textures\Mario_UI_font.png">
+      <Filter>Resource Files\Textures\Mario Default</Filter>
+    </Image>
+  </ItemGroup>
+</Project>

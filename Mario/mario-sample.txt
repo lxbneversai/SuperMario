@@ -1,0 +1,74 @@
+[SETTINGS]
+start	0
+width	320
+height	240
+
+#id	type	file
+# type: 0: intro, 1: play scene 
+[SCENES]
+0	intro.txt
+1	scene01.txt
+2	scene02.txt
+3	scene03.txt
+4	scene04.txt
+5	scene05.txt
+6	scene06.txt
+7   stage.txt
+8	gameover.txt
+9   stage_clear.txt
+99  scene0005.txt
+
+# id	file 
+[TEXTURES]
+-100	textures\bbox.png
+-200	textures\Black.png
+-300	textures\intro-mario.jpg
+
+0	textures\mario.png
+1   textures\mario_font.png
+2   textures\play_button.png
+3   textures\title_select_stage.png
+4   textures\back_button.png
+5   textures\background.png
+6   textures\stage_clear.png
+7   textures\game_over.png
+8   textures\mario_die.png
+9   textures\key.png
+10	textures\enemies.png
+20	textures\misc.png
+30  textures\player_slash.png
+40  textures\sword_in_rock.png
+41  textures\rubble.png
+50  textures\lucky_block_rainbow.png
+
+61 textures\stage1.png
+62 textures\stage2.png
+63 textures\stage3.png
+64 textures\stage4.png
+65 textures\stage5.png
+66 textures\stage6.png
+
+
+71 textures\stage1_yes.png
+72 textures\stage2_yes.png
+73 textures\stage3_yes.png
+74 textures\stage4_yes.png
+75 textures\stage5_yes.png
+76 textures\stage6_yes.png
+
+
+82 textures\stage2_no.png
+83 textures\stage3_no.png
+84 textures\stage4_no.png
+85 textures\stage5_no.png
+86 textures\stage6_no.png
+
+
+
+67 textures\pngegg.png
+
+70	textures\misc2.png
+80	textures\OverWorld.png
+90	textures\Castle.png
+
+100 textures\Mario_UI_font.png

@@ -1,0 +1,11 @@
+# id    left  top   right  bottom  texture_id
+[SPRITES]
+#Khoi bac
+760001   300     153   315     168     20
+
+#Khoi vang
+760002   318     153   333     168     20
+
+[ANIMATIONS]
+7600001	760001 1000
+7600002	760002 1000
